@@ -1,0 +1,49 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Large Dataset & Model Checkpoints (exceeds GitHub 100 MB limit)
+dataset/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.safetensors
+
+# Gradio Temporary & Flagged Files
+.gradio/
+flagged/
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+
+# macOS System Files
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Remotion Video Project (excluded from GitHub)
+video/
