@@ -16,7 +16,8 @@
 
 ## Pratinjau Proyek
 
-<video src="video/out/brain-mri.mp4" controls muted loop playsinline width="100%"></video>
+
+https://github.com/user-attachments/assets/2928e660-3136-478c-924c-1a0f57648cae
 
 
 ---
